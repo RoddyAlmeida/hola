@@ -1,4 +1,2 @@
 #!/bin/bash
-echo "Solución a la pregunta timeshift"
-
-#Escribe tu solución aquí:
+sudo timeshift --list --snapshot-device /dev/vdb1
